@@ -2,6 +2,7 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Arcadeflix - Emulador Master System</title>
     <style>
         body {
@@ -17,22 +18,21 @@
     </style>
 </head>
 <body>
-    <div id="game-container"></div>
- <div style="width:100%; height:100%;">
+ 
             <div id="game"></div>
-        </div>
+       
         <script>
+            const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.matchMedia('(pointer: coarse)').matches;
             EJS_player = "#game";
             EJS_core = "smsplus";
             EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
             EJS_gameUrl = "Duke_Nukem_v0.93.sms";
-            EJS_color = '#e87171'
-            EJS_AdUrl = 'ad1.html'
-            EJS_AdTimer = 10000
-            EJS_AdMode = 2
-            EJS_AdSize = ["300px", "300px"]
+       EJS_color = '#e87171';            
+            EJS_AdUrl = mobile ? 'ad-mobile.html' : 'ad1.html';
+            EJS_AdSize = mobile ? ['320px', '50px'] : ['300px', '250px'];
+            EJS_AdTimer = mobile ? -1 : 10000;
+            EJS_AdMode = 1;
         </script>
         <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
-</div>
 </body>
 </html>
