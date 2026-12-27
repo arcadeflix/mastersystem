@@ -23,12 +23,14 @@
             <div id="game"></div>
         </div>
         <script>
+            const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.matchMedia('(pointer: coarse)').matches;
             EJS_player = "#game";
             EJS_core = "smsplus";
             EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
             EJS_gameUrl = "Alex_Kidd_Stella_Adventure_World.sms";
-            EJS_color = '#e87171'; 
-           EJS_AdUrl = 'ad1.html';
+            EJS_color = '#e87171';            
+            EJS_AdUrl = mobile ? 'ad-mobile.html' : 'ad1.html';
+EJS_AdSize = mobile ? ['320px', '50px'] : ['300px', '250px'];
             EJS_AdTimer = 10000;
             EJS_AdMode = 1;
             EJS_AdSize = ["300px", "250px"];
