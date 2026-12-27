@@ -28,15 +28,12 @@
             EJS_pathtodata = "https://cdn.emulatorjs.org/stable/data/";
             EJS_gameUrl = "AlexKiddInBroNo-Mod-1.0.sms";
             EJS_color = '#e87171';
-            EJS_AdUrl = 'ad1.html';
-            EJS_AdTimer = 5000;
+          EJS_AdUrl = mobile ? 'ad-mobile.html' : 'ad1.html';
+EJS_AdSize = mobile ? ['320px', '50px'] : ['300px', '250px'];
+            EJS_AdTimer = mobile ? -1 : 5000;
             EJS_AdMode = 1;
-            EJS_AdSize = ["300px", "250px"];
         </script>
         <script src="https://cdn.emulatorjs.org/stable/data/loader.js"></script>
 </body>
 </html>
 
-
-
-</html>
